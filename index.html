@@ -284,24 +284,24 @@
   <script>
    
     const ROW_ONE = [
-      { src: "images/Background.png", label: "Architecture" },
-      { src: "images/IMG_E4324.JPG", label: "City lights" },
+      { src: "images/IMG7.png", label: "Architecture" },
+      { src: "images/IMG6.JPG", label: "City lights" },
       { src: "images/WZOUE3036.JPG", label: "Street moments" },
-      { src: "images/IMG_E4326.JPG", label: "Details" }
+      { src: "images/IMG9.JPG", label: "Details" }
     ];
 
     const ROW_TWO = [
-      { src: "images/Background.png", label: "Urban stories" },
-      { src: "images/IMG_E4324.JPG", label: "Events" },
-      { src: "images/IMG_E4325.JPG", label: "Stairs" },
-      { src: "images/IMG_E4326.JPG", label: "The city" }
+      { src: "images/IMG8.png", label: "Urban stories" },
+      { src: "images/IMG5.JPG", label: "Events" },
+      { src: "images/IMG2.JPG", label: "Stairs" },
+      { src: "images/harrypotter.JPG", label: "shooting" }
     ];
 
     function makeCard(item) {
       const card = document.createElement("div");
       card.className = "work-card";
       card.style.cursor = "pointer";
-      const image = document.createElement("img");
+      const image = document.createElement("img");   
       image.src = item.src;
       image.alt = item.label;
       image.loading = "lazy";
